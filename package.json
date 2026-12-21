@@ -41,6 +41,6 @@
   "devDependencies": {
     "@types/node": "^24.19.5",
     "prettier": "^3.10.3",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
